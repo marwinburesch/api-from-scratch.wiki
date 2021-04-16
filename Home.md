@@ -1,8 +1,10 @@
 # Welcome to the api-from-scratch wiki!
 
-This is a documentation of an API, which doesn't exist yet. Yup, we're from the future 👽.
+![cover image](./cover.png)
 
-No, seriously: This is an exercise intended as a guide to create a ReST API from scratch using Node.js, Express.js, Mongoose.js & of course MongoDB. The goal is to use this wiki as guidelines for various endpoints, try to add as many endpoints as you can, but be aware the goal is to repeat content from this week.
+This is a documentation of an API, which doesn't exist yet. Yup, we're from the future 👽
+
+_No, seriously:_ This is an exercise intended as a guide to create a ReST API from scratch using Node.js, Express.js, Mongoose.js & of course MongoDB. The goal is to use this wiki as guidelines for various endpoints, try to add as many endpoints as you can, but be aware the goal is to repeat content from this week.
 
 ## Limitations & Disclaimer
 

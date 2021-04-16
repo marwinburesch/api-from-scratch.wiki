@@ -2,7 +2,7 @@ Contents
 
 [Home](/Home.md)
 
-[GET endpoints](endpoints/GET.md)  
-[POST endpoints](endpoints/POST.md)  
-[PATCH endpoints](endpoints/PATCH.md)  
-[DELETE endpoints](endpoints/DELETE.md)
+[GET endpoints](GET.md)  
+[POST endpoints](POST.md)  
+[PATCH endpoints](PATCH.md)  
+[DELETE endpoints](DELETE.md)

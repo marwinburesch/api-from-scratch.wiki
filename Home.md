@@ -51,3 +51,10 @@ app.use(cors());
 | `firstName` | string |       |
 | `lastName`  | string |       |
 | `course`    | number |       |
+
+# BONUS
+
+Some extra challenges 👾
+
+- A student can be assigned to more than one course
+- Students can also be added via the endpiont `/students`, the course name can be specified to assign a student to a course, if the course name is not specified the backend takes note of that (e.g. a placeholder entry or a separate collection)
